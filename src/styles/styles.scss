@@ -1,0 +1,372 @@
+/* Menu */
+.ant-menu-vertical .ant-menu-item:hover,
+.ant-menu-inline .ant-menu-item:hover {
+  background: linear-gradient(90deg, rgba(198, 198, 237, 0.18) 0%, rgba(240, 231, 255, 0.08) 45%, rgba(243, 243, 250, 0.03) 100%) !important;
+  color: #fff !important;
+  border-radius: 0;
+}
+
+.ant-menu-submenu-selected>.ant-menu-submenu-title {
+  background: linear-gradient(90deg, rgba(198, 198, 237, 0.18) 0%, rgba(240, 231, 255, 0.08) 45%, rgba(243, 243, 250, 0.03) 100%) !important;
+  font-weight: 600;
+  color: #fff !important;
+
+}
+
+.ant-menu-vertical .ant-menu-item,
+.ant-menu-inline .ant-menu-item {
+  padding-left: 24px !important;
+  color: #fff !important;
+}
+
+.ant-menu-submenu-inline .ant-menu-vertical .ant-menu-item,
+.ant-menu-submenu-inline .ant-menu-inline .ant-menu-item {
+  padding-left: 30px !important;
+  color: #fff !important;
+}
+
+.ant-menu-vertical .ant-menu-item-selected,
+.ant-menu-submenu-inline .ant-menu-inline .ant-menu-item-selected {
+  background: linear-gradient(90deg, rgba(198, 198, 237, 0.18) 0%, rgba(240, 231, 255, 0.08) 45%, rgba(243, 243, 250, 0.03) 100%) !important;
+  color: #fff !important;
+  border-left: 4px solid #fff;
+  border-radius: 0 !important;
+  padding-left: 30px !important;
+}
+
+.ant-menu-vertical .ant-menu-item-selected,
+.ant-menu-inline .ant-menu-item-selected {
+  background: linear-gradient(90deg, rgba(198, 198, 237, 0.18) 0%, rgba(240, 231, 255, 0.08) 45%, rgba(243, 243, 250, 0.03) 100%) !important;
+  color: #fff !important;
+  border-left: 4px solid #fff;
+  border-radius: 0 !important;
+  padding-left: 22px !important;
+}
+
+.ant-menu-vertical .ant-menu-item {
+  padding-left: 26px !important;
+}
+
+.ant-menu-vertical .ant-menu-item,
+.ant-menu-vertical .ant-menu-submenu-title,
+.ant-menu-vertical .ant-menu-item-selected {
+  display: flex;
+}
+
+.ant-menu-submenu-popup .ant-menu-sub {
+  background: linear-gradient(rgb(5, 29, 116) 0%, rgb(9, 55, 218) 100%);
+}
+
+.ant-menu-submenu-popup .ant-menu-sub .ant-menu-item {
+  display: flex;
+  align-items: center;
+}
+
+.ant-layout-sider-trigger {
+  background: linear-gradient(rgb(5, 29, 116) 0%, rgb(9, 55, 218) 100%) !important;
+}
+
+.ant-menu-item-selected .ant-menu-title-content {
+  color: #fff !important;
+  font-weight: 700;
+}
+
+.ant-menu-submenu-title,
+.ant-menu-item {
+  color: #fff !important;
+  padding-top: 32px !important;
+  padding-bottom: 32px !important;
+}
+
+/* End Menu */
+
+.ant-select {
+  padding-block: 8px !important;
+}
+
+.ant-breadcrumb-link {
+  font-weight: 600;
+}
+
+/* Tabs Brand platform */
+.custom-tabs .ant-tabs-tab-btn {
+  color: #9ca3af;
+  font-weight: 400;
+}
+
+.custom-tabs .ant-tabs-tab-btn:hover {
+  color: #4f46e5;
+}
+
+.custom-tabs .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+/* End Tabs Brand platform */
+
+/* custom-dragger */
+.custom-dragger .ant-upload-drag {
+  border: 2px dashed #cbd5e1 !important;
+  /* slate-300 */
+  border-radius: 20px;
+  background-color: #fff;
+  transition: all 0.2s ease;
+}
+
+.custom-dragger .ant-upload-drag:hover {
+  border-color: #60a5fa !important;
+  /* blue-400 */
+  background-color: rgba(59, 130, 246, 0.06);
+  /* xanh mờ */
+}
+
+.custom-dragger .ant-upload-drag.ant-upload-drag-hover {
+  border-color: #3b82f6;
+  /* blue-500 */
+  background-color: rgba(59, 130, 246, 0.1);
+}
+
+.image-drag-icon .ant-upload-drag {
+  background-color: rgba(250, 245, 255, 1);
+  border: 2px dashed;
+  border-color: rgba(233, 2, 255, 1);
+}
+
+.custom-upload .ant-card-head {
+  border-bottom: 1px solid rgba(59, 130, 246, 1);
+}
+
+.custom-image .ant-card-head {
+  border-bottom: 1px solid rgba(59, 130, 246, 1);
+}
+
+.fileCard .ant-card-head {
+  border-bottom: 1px solid rgba(59, 130, 246, 1);
+}
+
+.ant-tree .ant-tree-checkbox:not(.ant-tree-checkbox-disabled):hover .ant-tree-checkbox-inner {
+  background-color: #1677ff;
+}
+
+.ant-tree .ant-tree-checkbox-indeterminate .ant-tree-checkbox-inner {
+  background-color: #1677ff;
+}
+
+.ant-tree .ant-tree-checkbox-indeterminate .ant-tree-checkbox-inner:after {
+    width: 5px;
+    height: 9px;
+    border: 2px solid #fff;
+    border-top: 0;
+    border-left: 0;
+    transform: rotate(45deg) scale(1)
+        translate(-90%, -20%);
+    border-radius: 0;
+    background: transparent;
+    inset-inline-start: 50%;
+    top: 45%;
+}
+
+@media (min-width: 767.98px) {
+  .custom-upload .ant-card-body {
+    padding-right: 0px !important;
+  }
+
+  .custom-image .ant-card-body {
+    padding-left: 0px !important;
+  }
+}
+
+
+/* end custom-dragger */
+
+.ant-drawer-close {
+  color: white !important;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.nwp-market .ant-collapse-panel-active,
+.nwp-dataHealth .ant-collapse-panel-active,
+.nwp-upload .ant-collapse-panel-active {
+  border-radius: 0px 0px 16px 16px !important;
+}
+
+.nwp-market .ant-collapse-panel-active .ant-collapse-body {
+  padding-inline: 24px;
+  padding-top: 8px;
+  padding-bottom: 24px;
+}
+
+.nwp-dataHealth .ant-collapse-panel-active .ant-collapse-body {
+  padding-inline: 24px;
+  padding-bottom: 24px;
+}
+
+.nwp-upload .ant-collapse-panel-active .ant-collapse-body {
+  padding-bottom: 24px;
+  padding-top: 0px;
+}
+
+
+.custom-progress .ant-progress-inner {
+  background-color: #e5e7eb;
+  /* trail */
+  border-radius: 999px;
+}
+
+.custom-progress .ant-progress-bg {
+  border-radius: 999px;
+}
+
+.dashboard-select.ant-select-focused .ant-select-selector,
+.dashboard-select:hover .ant-select-selector {
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+.responsive-card .ant-card-body {
+  padding: 24px;
+}
+
+@media (max-width: 767px) {
+  .responsive-card .ant-card-body {
+    padding: 12px;
+  }
+}
+
+:where(.css-dev-only-do-not-override-1uga22k).ant-collapse>.ant-collapse-item:first-child,
+:where(.css-dev-only-do-not-override-1uga22k).ant-collapse>.ant-collapse-item:first-child>.ant-collapse-header,
+:where(.css-dev-only-do-not-override-1uga22k).ant-collapse>.ant-collapse-item:last-child,
+:where(.css-dev-only-do-not-override-1uga22k).ant-collapse>.ant-collapse-item:last-child>.ant-collapse-header {
+  border-radius: 16px;
+}
+
+.ant-steps-item-finish .ant-steps-item-title {
+  color: #16a34a !important;
+  font-weight: 600;
+}
+
+.ant-steps-item-process .ant-steps-item-title {
+  color: #2563eb !important;
+  font-weight: 600;
+}
+
+.ant-steps-item-finish .ant-steps-item-tail::after {
+  background-color: #22c55e !important;
+}
+
+.ant-steps-item-process .ant-steps-item-icon {
+  background: #2563eb !important;
+  border-color: #2563eb !important;
+}
+
+.ant-layout-sider.app-sider {
+  background: linear-gradient(135deg, #6d28d9, #2563eb);
+}
+
+.ant-layout-sider.app-sider .ant-menu {
+  background: transparent !important;
+}
+
+.ant-layout-sider.app-sider .ant-menu-item-selected {
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+
+.text-title {
+  color: var(--title-primary);
+}
+
+/* khi đang ở gradient mode */
+.title-gradient-mode .text-title {
+  background: var(--title-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.bg-color {
+  background: var(--bg-gradient, var(--bg-primary));
+}
+
+.tiptap-editor {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px;
+  min-height: 200px !important;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.tiptap-editor .ProseMirror {
+  outline: none;
+}
+
+.tiptap-editor .ProseMirror p {
+  margin: 0;
+}
+
+.editor-toolbar {
+  border-bottom: 1px solid #eee;
+  padding: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.editor-toolbar button {
+  border: 1px solid #ddd;
+  background: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.editor-toolbar button:hover {
+  background: #f5f5f5;
+}
+.ProseMirror ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.ProseMirror ol {
+  list-style-type: decimal;
+  padding-left: 20px;
+}
+
+.editor-toolbar button.active {
+  background: #e6f4ff;
+  border-color: #1677ff;
+}
+
+.tiptap-editor h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 4px 0;
+}
+
+.tiptap-editor h2 {
+  font-size: 26px;
+  font-weight: 600;
+  margin: 4px 0;
+}
+
+.tiptap-editor h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 4px 0;
+}
+
+.tiptap-editor p {
+  font-size: 16px;
+  margin: 2px 0;
+}
